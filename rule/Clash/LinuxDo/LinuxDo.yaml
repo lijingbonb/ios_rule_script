@@ -1,0 +1,6 @@
+# NAME: LinuxDo
+# AUTHOR: lijingbonb
+payload:
+  - PROCESS-NAME,com.github.lingyan000.fluxdo
+  - DOMAIN-SUFFIX,linux.do
+  - DOMAIN-SUFFIX,linuxdo.org
